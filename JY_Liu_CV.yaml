@@ -26,13 +26,30 @@ cv:
           - Led solution architecture and technical delivery across VFS Global's visa and consular platforms — translating business and security requirements into cloud-native application, integration, and data architectures while coordinating frontend, backend, and platform delivery and remaining hands-on across the stack.
           - Delivered high-security Consular Dashboard with granular RBAC and ABAC access controls, an ADR portal with structured document submission, ETL-backed operational visibility, a digital corporate visa platform for high-volume agent workflows, and SAP Concur to OneVasco integration — supporting multi-country diplomatic operations for VFS Global.
       - company: Shift Markets
-        position: Senior Software Engineer
+        position: Senior Software Engineer (Consulting)
         start_date: 2023-01
         end_date: present
         location: Remote (NY, US)
         highlights:
           - Lead engineer for CXM Direct (worldwide multi-asset trading platform) and CRM initiatives, owning backend delivery with ThinkPHP and frontend execution in TypeScript.
           - Engineered a Unified Payment Gateway integrating 12 PSPs across 12+ regions and 17+ currencies, supporting 235,000+ registered users across CXMD (Singapore) and CXMT (Tokyo) trading platforms.
+      - company: InnoLab Global
+        position: Senior Information Technology Consultant
+        start_date: 2018-09
+        end_date: present
+        location: Remote (KL, Malaysia)
+        highlights:
+          - Led architecture, delivery, and technical mentoring across mobile, web, backend, and cloud engagements for a diverse client portfolio — building scalable solutions while developing junior engineering capability.
+          - Shipped the Forest City Super App on a Turborepo + Next.js + Prisma + PostgreSQL + Auth.js stack covering community, events, payments, partner portal, and admin console features for residents and partners.
+          - Architected and led delivery for AvaEra's compensation platform — modernized legacy stack into pnpm + Turborepo monorepo with Next.js, Prisma, PostgreSQL, and a 15-service reward engine covering direct sponsor, team bonus, pool sharing, profit distribution, and merchant commissions.
+          - Built and shipped HappyAI for Gembira Bina Sdn Bhd, an AI-powered tender document extraction and validation platform — Next.js + FastAPI + SQLite with Groq LLM primary / Ollama fallback, confidence-badged review UI, and deterministic batch ingest pipeline.
+      - company: MaiDaLv
+        position: Senior Full Stack Developer
+        start_date: 2025-02
+        end_date: 2025-05
+        location: Remote (GZ, China)
+        highlights:
+          - Delivered Spring Boot, UniApp, Vue.js, and Python-based product workflows covering subscription management, WeChat payment integration, and IP-risk scanning.
       - company: InternetBrands
         position: Senior Web Engineer
         start_date: 2023-04
@@ -42,13 +59,14 @@ cv:
           - Maintained and improved the Dentrix Hub Forms (Online Form for Dentrix & HOP) Laravel backend — patient form management platform for dental practices, focused on reliability, performance, and scale.
           - Introduced PHP linting and unit testing standards, growing test coverage from 0% to 90% across the codebase.
           - Managed Kubernetes deployment with Helm and Rancher for the backend.
-      - company: MaiDaLv
-        position: Senior Full Stack Developer
-        start_date: 2025-02
-        end_date: 2025-05
-        location: Remote (GZ, China)
+      - company: Buddy Holdings Pte Ltd
+        position: Senior Information Technology Consultant
+        start_date: 2016-09
+        end_date: 2024-01
+        location: Remote (Singapore)
         highlights:
-          - Delivered Spring Boot, UniApp, Vue.js, and Python-based product workflows covering subscription management, WeChat payment integration, and IP-risk scanning.
+          - Architected and led delivery of the Buddy System Asia MLM platform serving 2,000+ active members across Singapore, Malaysia, China, and Indonesia — Angular + Laravel + MySQL + Kafka covering hierarchy management, point calculations, point redemption, inventory tracking, and family tree updates at scale.
+          - Built agent-facing UI for real-time tracking of progress, points, and family trees across the multi-country user base.
       - company: Cake Experiential Communications Asia
         position: Solutions Architect
         start_date: 2021-04
@@ -65,23 +83,6 @@ cv:
         highlights:
           - Built full-stack recruiter tooling for Superpowered using Next.js and Koa.js, with emphasis on workflow efficiency and usable internal product design.
           - Strengthened dashboard responsiveness and release quality through improved testing and deployment automation.
-      - company: InnoLab Global
-        position: Senior Information Technology Consultant
-        start_date: 2018-09
-        end_date: present
-        location: Remote (KL, Malaysia)
-        highlights:
-          - Led architecture, delivery, and technical mentoring across mobile, web, backend, and cloud engagements for a diverse client portfolio — building scalable solutions while developing junior engineering capability.
-          - Shipped the Forest City Super App on a Turborepo + Next.js + Prisma + PostgreSQL + Auth.js stack covering community, events, payments, partner portal, and admin console features for residents and partners.
-          - Architected and led delivery for AvaEra's compensation platform — modernized legacy stack into pnpm + Turborepo monorepo with Next.js, Prisma, PostgreSQL, and a 15-service reward engine covering direct sponsor, team bonus, pool sharing, profit distribution, and merchant commissions.
-          - Built and shipped HappyAI for Gembira Bina Sdn Bhd, an AI-powered tender document extraction and validation platform — Next.js + FastAPI + SQLite with Groq LLM primary / Ollama fallback, confidence-badged review UI, and deterministic batch ingest pipeline.
-      - company: Supahands
-        position: Full Stack Developer
-        start_date: 2018-02
-        end_date: 2018-06
-        location: Remote (KL, Malaysia)
-        highlights:
-          - Built full-stack features for Supahands' distributed-team platform supporting crowdsourced microtask workflows.
       - company: The Consociation LLP
         position: Information Technology Consultant
         start_date: 2016-09
@@ -89,14 +90,13 @@ cv:
         location: Remote (Singapore)
         highlights:
           - Led full-stack delivery for products including iHeartCity and Swiiipe using Angular, NestJS, GraphQL, and Firebase with AWS-based DevOps automation.
-      - company: Buddy Holdings Pte Ltd
-        position: Senior Information Technology Consultant
-        start_date: 2016-09
-        end_date: 2024-01
-        location: Remote (Singapore)
+      - company: Supahands
+        position: Full Stack Developer
+        start_date: 2018-02
+        end_date: 2018-06
+        location: Remote (KL, Malaysia)
         highlights:
-          - Architected and led delivery of the Buddy System Asia MLM platform serving 2,000+ active members across Singapore, Malaysia, China, and Indonesia — Angular + Laravel + MySQL + Kafka covering hierarchy management, point calculations, point redemption, inventory tracking, and family tree updates at scale.
-          - Built agent-facing UI for real-time tracking of progress, points, and family trees across the multi-country user base.
+          - Built full-stack features for Supahands' distributed-team platform supporting crowdsourced microtask workflows.
     earlier_experience:
       - bullet: Nexstream Sdn Bhd (Hybrid App Developer, 2014–2015, KL) · Netccentric Pte Ltd (Software Developer, 2015, Singapore) · Fuji Xerox Pte Ltd (Embedded Software Engineer, 2016, Singapore)
     education:
