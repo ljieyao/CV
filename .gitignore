@@ -1,6 +1,11 @@
 # RenderCV intermediate output (regenerated on `rendercv render`)
 rendercv_output/
 
+# Per-JD tailored CVs and their rendered PDFs.
+# These name the companies being applied to - never commit them to this public repo.
+variants/
+out/
+
 # Cross-platform junk
 .DS_Store
 .venv/
